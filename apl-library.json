@@ -1,0 +1,20 @@
+{
+  "name": "mistune",
+  "package": "mistune",
+  "version": "1.0.0",
+  "title": "مكتبة mistune — محلل ماركداون سريع للغة APL",
+  "description": "محلل ماركداون سريع. كلمات عربية للغة APL تلف حزمة mistune.",
+  "entry": "mistune_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mistune"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mistune"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mistune"
+}
